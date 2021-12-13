@@ -8,3 +8,4 @@ In the root-directory of the repository:
  3. Publish the package: `python -m twine upload dist/*`
  4. Tag the current commit, e.g. `git tag -a v1.0.3`
  5. Share the created tag, e.g. `git push origin v1.0.3`
+ 6. `rm -rf dist/*`
